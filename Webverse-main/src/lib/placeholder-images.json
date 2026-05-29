@@ -1,0 +1,233 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "platform-logo",
+      "description": "WebVerse brand logo.",
+      "imageUrl": "https://firebasestorage.googleapis.com/v0/b/studio-8229369375-64b8c.firebasestorage.app/o/logo.png?alt=media",
+      "imageHint": "brand logo"
+    },
+    {
+      "id": "cover-cosmic-odyssey",
+      "description": "A lone astronaut looking at a swirling galaxy.",
+      "imageUrl": "https://images.unsplash.com/photo-1538370965046-79c0d6907d47?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzcGFjZSUyMGdhbGF4eXxlbnwwfHx8fDE3NjM3MTEwMTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "space galaxy"
+    },
+    {
+      "id": "cover-blade-fallen",
+      "description": "A warrior with a glowing sword in a dark forest.",
+      "imageUrl": "https://images.unsplash.com/photo-1759157757147-ca561c9cb629?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmYW50YXN5JTIwc3dvcmR8ZW58MHx8fHwxNzYzNzI4MzMwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fantasy sword"
+    },
+    {
+      "id": "cover-mystic-scholars",
+      "description": "A group of scholars in a grand library filled with floating books.",
+      "imageUrl": "https://images.unsplash.com/photo-1521920592574-49e0b121c964?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmYW50YXN5JTIwbGlicmFyeXxlbnwwfHx8fDE3NjM3NDcwMzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fantasy library"
+    },
+    {
+      "id": "page-cosmic-1-1",
+      "description": "The spaceship taking off from a futuristic city.",
+      "imageUrl": "https://images.unsplash.com/photo-1763198216825-06c985c712a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzcGFjZXNoaXAlMjBjaXR5fGVufDB8fHx8MTc2MzgxNTk1Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "spaceship city"
+    },
+    {
+      "id": "page-cosmic-1-2",
+      "description": "The astronaut inside the cockpit, looking at star charts.",
+      "imageUrl": "https://images.unsplash.com/photo-1509196845084-633821d238d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjb2NrcGl0JTIwc3RhcnN8ZW58MHx8fHwxNzYzODE1OTUyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cockpit stars"
+    },
+    {
+      "id": "page-cosmic-1-3",
+      "description": "A strange alien creature floating outside the window.",
+      "imageUrl": "https://images.unsplash.com/photo-1616808830150-562e1d55778b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhbGllbiUyMHNwYWNlfGVufDB8fHx8MTc2MzgxNTk1Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "alien space"
+    },
+    {
+      "id": "page-blade-1-1",
+      "description": "A hero stands on a cliff.",
+      "imageUrl": "https://images.unsplash.com/photo-1755462525849-258dee247b12?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxmYW50YXN5JTIwY2xpZmZ8ZW58MHx8fHwxNzYzODE1OTUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fantasy cliff"
+    },
+    {
+      "id": "page-blade-1-2",
+      "description": "The hero draws their sword.",
+      "imageUrl": "https://images.unsplash.com/photo-1762275590057-7d3d2d518df9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxmYW50YXN5JTIwc3dvcmR8ZW58MHx8fHwxNzYzNzI4MzMwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fantasy sword"
+    },
+    {
+      "id": "page-cosmic-3-1",
+      "description": "A view of a twin-sun system from the cockpit.",
+      "imageUrl": "https://images.unsplash.com/photo-1681184263839-ddaba83a07ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0d2luJTIwc3Vuc3xlbnwwfHx8fDE3NjcxMjkzOTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "twin suns"
+    },
+    {
+      "id": "page-cosmic-3-2",
+      "description": "The astronaut meets a wise old alien.",
+      "imageUrl": "https://images.unsplash.com/photo-1709396788102-e05c928b5a3a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx3aXNlJTIwYWxpZW58ZW58MHx8fHwxNzY3MTI5MzkzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wise alien"
+    },
+    {
+      "id": "page-blade-2-1",
+      "description": "The hero enters a ruined city.",
+      "imageUrl": "https://images.unsplash.com/photo-1749111728355-7a8824010fbe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cnVpbmVkJTIwY2l0eXxlbnwwfHx8fDE3NjcwOTM0MzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ruined city"
+    },
+    {
+      "id": "page-blade-2-2",
+      "description": "A monster emerges from the shadows.",
+      "imageUrl": "https://images.unsplash.com/photo-1664548726466-926d0ebea808?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzaGFkb3clMjBtb25zdGVyfGVufDB8fHx8MTc2NzEyOTM5M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "shadow monster"
+    },
+    {
+      "id": "page-blade-3-1",
+      "description": "The hero discovers an ancient map.",
+      "imageUrl": "https://images.unsplash.com/photo-1764792522973-7b9cc4c9ae16?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YW5jaWVudCUyMG1hcHxlbnwwfHx8fDE3NjcxMjkzOTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ancient map"
+    },
+    {
+      "id": "page-mystic-1-1",
+      "description": "A student arrives at the magic academy.",
+      "imageUrl": "https://images.unsplash.com/photo-1656667587994-2786c44262ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtYWdpYyUyMGFjYWRlbXl8ZW58MHx8fHwxNzY3MTI5MzkzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "magic academy"
+    },
+    {
+      "id": "page-mystic-1-2",
+      "description": "The student casts their first spell.",
+      "imageUrl": "https://images.unsplash.com/photo-1747862751244-d71716513fa1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmaXJzdCUyMHNwZWxsfGVufDB8fHx8MTc2NzEyOTM5M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "first spell"
+    },
+    {
+      "id": "page-mystic-2-1",
+      "description": "A secret passage is found behind a bookshelf.",
+      "imageUrl": "https://images.unsplash.com/photo-1759304427384-030c971fe007?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2VjcmV0JTIwcGFzc2FnZXxlbnwwfHx8fDE3NjcxMjkzOTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "secret passage"
+    },
+    {
+      "id": "page-cosmic-4-1",
+      "description": "Flying through a red nebula",
+      "imageUrl": "https://images.unsplash.com/photo-1718878580226-3a17e57c6b41?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxyZWQlMjBuZWJ1bGF8ZW58MHx8fHwxNzY5MDQyNTE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "red nebula"
+    },
+    {
+      "id": "page-cosmic-4-2",
+      "description": "Discovering an abandoned space station",
+      "imageUrl": "https://images.unsplash.com/photo-1751438593457-3b890961a5d0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkZXJlbGljdCUyMHNwYWNlJTIwc3RhdGlvbnxlbnwwfHx8fDE3NjkwNDI1MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "derelict station"
+    },
+    {
+      "id": "page-cosmic-5-1",
+      "description": "Finding a holographic recording from Earth",
+      "imageUrl": "https://images.unsplash.com/photo-1692225492163-54215223f663?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXJkYm9hcmQlMjBob2xvZ3JhbXxlbnwwfHx8fDE3NjkwNDI1MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hologram message"
+    },
+    {
+      "id": "page-blade-4-1",
+      "description": "Confronting a hooded figure in a dark alley",
+      "imageUrl": "https://images.unsplash.com/photo-1753444093952-6a6c4021235e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxob29kZWQlMjBmaWd1cmV8ZW58MHx8fHwxNzY5MDQyNTE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hooded figure"
+    },
+    {
+      "id": "page-blade-4-2",
+      "description": "A fast-paced sword fight ensues",
+      "imageUrl": "https://images.unsplash.com/photo-1759157757049-9b437e50c765?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmYW50YXN5JTIwc3dvcmQlMjBmaWdodHxlbnwwfHx8fDE3NjkwNDI1MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sword fight"
+    },
+    {
+      "id": "page-mystic-3-1",
+      "description": "An alchemy experiment goes wrong with a colorful explosion",
+      "imageUrl": "https://images.unsplash.com/photo-1599399411693-0685959543e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjJ2sJTIwZXhwbG9zaW9ufGVufDB8fHx8MTc2OTA0MjUxNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "colorful explosion"
+    },
+    {
+      "id": "page-mystic-3-2",
+      "description": "A small, cute, magical creature is accidentally created",
+      "imageUrl": "https://images.unsplash.com/photo-1764658242416-d8a43652876b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjdXRlJTIwZmFudGFzeSUyMGNyZWF0dXJlfGVufDB8fHx8MTc2OTA0MjUxNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cute creature"
+    },
+    {
+      "id": "cover-little-did-we-know",
+      "description": "An anime couple in a tender embrace.",
+      "imageUrl": "https://images.unsplash.com/photo-1678489819892-f58fb78d38eb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxhbmltZSUyMGNvdXBsZXxlbnwwfHx8fDE3NjcyMTEzMzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "anime couple"
+    },
+    {
+      "id": "cover-mr-beta",
+      "description": "Two men in a gentle, romantic pose.",
+      "imageUrl": "https://images.unsplash.com/photo-1703112903983-dc68f151b3c0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhbmltZSUyMGNvdXBsZXxlbnwwfHx8fDE3NjcyMTEzMzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "anime couple"
+    },
+    {
+      "id": "cover-baby-divine-beast",
+      "description": "A beautiful princess holding a magical baby.",
+      "imageUrl": "https://images.unsplash.com/photo-1663035308980-9cdfdb6e05b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhbmltZSUyMHByaW5jZXNzfGVufDB8fHx8MTc2NzI3MTg1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "anime princess"
+    },
+    {
+      "id": "gift-thumbs-up",
+      "imageUrl": "https://images.unsplash.com/photo-1693168058020-fd7445ff87df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx0aHVtYnMlMjB1cHxlbnwwfHx8fDE3Njc2ODU5NjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "thumbs up"
+    },
+    {
+      "id": "gift-fire",
+      "imageUrl": "https://images.unsplash.com/photo-1600689851799-a860e6b0ea77?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxNXx8ZmlyZSUyMGVtb2ppfGVufDB8fHx8MTc2NzY4NTk2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fire emoji"
+    },
+    {
+      "id": "gift-rose",
+      "imageUrl": "https://images.unsplash.com/photo-1692965977068-eeb301b68121?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyb3NlJTIwZW1vaml8ZW58MHx8fHwxNzY3Njg1OTY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rose emoji"
+    },
+    {
+      "id": "gift-love",
+      "imageUrl": "https://images.unsplash.com/photo-1624887009213-040347b804c1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxoZWFydCUyMGVtb2ppfGVufDB8fHx8MTc2NzY4NTk2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "heart emoji"
+    },
+    {
+      "id": "gift-happy-day",
+      "imageUrl": "https://images.unsplash.com/photo-1573289430042-2c2756bb0f4b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyYWluYm93JTIwZW1vaml8ZW58MHx8fHwxNzY3Njg1OTY0fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "rainbow emoji"
+    },
+    {
+      "id": "gift-fancy-pearl",
+      "imageUrl": "https://images.unsplash.com/photo-1604339566402-51aacfd0e5fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwZWFybCUyMGVtb2ppfGVufDB8fHx8MTc2NzY4NTk2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pearl emoji"
+    },
+    {
+      "id": "gift-1st-place",
+      "imageUrl": "https://images.unsplash.com/photo-1763634706820-5e06b516d297?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtZWRhbCUyMGVtb2ppfGVufDB8fHx8MTc2NzY4NTk2NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "medal emoji"
+    },
+    {
+      "id": "gift-lets-ride",
+      "imageUrl": "https://images.unsplash.com/photo-1666635376190-7657e37c568f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjYXIlMjBlbW9qaXxlbnwwfHx8fDE3Njc2ODU5NjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "car emoji"
+    },
+    {
+      "id": "gift-gold-gummy",
+      "imageUrl": "https://images.unsplash.com/photo-1675437434916-fd6d0b03749d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxndW1teSUyMGJlYXJ8ZW58MHx8fHwxNzY3Njg1OTY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gummy bear"
+    },
+    {
+      "id": "gift-elite-status",
+      "imageUrl": "https://images.unsplash.com/photo-1712589899171-3687021a6101?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHhhaXJwbGFuZSUyMGVtb2ppfGVufDB8fHx8MTc2NzY4NTk2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "airplane emoji"
+    },
+    {
+      "id": "gift-ice-diamond",
+      "imageUrl": "https://images.unsplash.com/photo-1766430249896-c8f261eb4b42?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkaWFtb25kJTIwZW1vaml8ZW58MHx8fHwxNzY3Njg1OTY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "diamond emoji"
+    },
+    {
+      "id": "gift-pure-royalty",
+      "imageUrl": "https://images.unsplash.com/photo-1571149060217-e0045277ea68?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjcm93biUyMGVtb2ppfGVufDB8fHx8MTc2NzY4NTk2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "crown emoji"
+    },
+    {
+      "id": "upload-hero",
+      "description": "A top-down view of a desk with a laptop, notebook, coffee, and plants.",
+      "imageUrl": "https://images.unsplash.com/photo-1499750310107-5fef28a66643?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3cml0aW5nJTIwb24lMjBjb21wdXRlcnxlbnwwfHx8fDE3MTU2OTQwNzV8MA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageHint": "writing desk"
+    }
+  ]
+}

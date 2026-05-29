@@ -1,0 +1,209 @@
+
+{
+  "entities": {
+    "UserProfile": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "UserProfile",
+      "type": "object",
+      "description": "Stores user-specific data such as username, bio, and platform status.",
+      "properties": {
+        "id": { "type": "string" },
+        "username": { "type": "string" },
+        "email": { "type": "string", "format": "email" },
+        "profilePicture": { "type": "string", "format": "uri" },
+        "bio": { "type": "string" },
+        "isCreator": { "type": "boolean" },
+        "isAdmin": { "type": "boolean" },
+        "joinDate": { "type": "string", "format": "date-time" },
+        "coins": { "type": "number" },
+        "subscriptionTier": { "type": "string", "enum": ["Reader", "Manga-Fan"] },
+        "isPromoPremium": { "type": "boolean" },
+        "premiumUntil": { "type": "string", "format": "date-time" },
+        "status": { "type": "string", "enum": ["Ongoing", "Completed", "Hiatus", "Season End", "Coming Soon"] }
+      },
+      "required": ["id", "username", "email", "isCreator", "isAdmin"]
+    },
+    "CommunityPost": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "CommunityPost",
+      "type": "object",
+      "description": "A social post shared by a creator.",
+      "properties": {
+        "id": { "type": "string" },
+        "creatorId": { "type": "string" },
+        "creatorUsername": { "type": "string" },
+        "creatorProfilePicture": { "type": "string" },
+        "content": { "type": "string" },
+        "imageUrls": { "type": "array", "items": { "type": "string" } },
+        "timestamp": { "type": "string", "format": "date-time" },
+        "likes": { "type": "number" },
+        "likedBy": { "type": "array", "items": { "type": "string" } },
+        "commentCount": { "type": "number" },
+        "viewCount": { "type": "number" }
+      },
+      "required": ["creatorId", "content", "timestamp"]
+    },
+    "PromoCode": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "PromoCode",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "code": { "type": "string" },
+        "duration": { "type": "string", "enum": ["week", "month"] },
+        "isUsed": { "type": "boolean" },
+        "usedBy": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "createdBy": { "type": "string" }
+      }
+    },
+    "Manga": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Manga",
+      "type": "object",
+      "description": "Represents a manga series.",
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "author": { "type": "string" },
+        "authorId": { "type": "string" },
+        "description": { "type": "string" },
+        "coverImageUrl": { "type": "string", "format": "uri" },
+        "genres": { "type": "array", "items": { "type": "string" } },
+        "isCompleted": { "type": "boolean" },
+        "status": { "type": "string", "enum": ["Ongoing", "Completed", "Hiatus", "Season End", "Coming Soon"] },
+        "viewCount": { "type": "number" },
+        "likeCount": { "type": "number" },
+        "lastUpdated": { "type": "string", "format": "date-time" },
+        "isFeatured": { "type": "boolean" },
+        "isHidden": { "type": "boolean" }
+      },
+      "required": ["id", "title", "authorId", "genres", "status"]
+    },
+    "Chapter": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Chapter",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "chapterNumber": { "type": "number" },
+        "title": { "type": "string" },
+        "pageImageUrls": { "type": "array", "items": { "type": "string" } },
+        "releaseDate": { "type": "string", "format": "date-time" }
+      }
+    },
+    "CreatorApplication": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "CreatorApplication",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "creatorName": { "type": "string" },
+        "status": { "type": "string", "enum": ["pending", "approved", "rejected"] },
+        "submittedAt": { "type": "string", "format": "date-time" }
+      }
+    },
+    "PayoutRequest": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "PayoutRequest",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "username": { "type": "string" },
+        "amount": { "type": "number" },
+        "currency": { "type": "string" },
+        "status": { "type": "string", "enum": ["pending", "completed", "failed"] },
+        "requestedAt": { "type": "string", "format": "date-time" }
+      }
+    },
+    "AdminLog": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "AdminLog",
+      "type": "object",
+      "description": "Logs administrative actions for auditing.",
+      "properties": {
+        "id": { "type": "string" },
+        "adminUid": { "type": "string" },
+        "adminUsername": { "type": "string" },
+        "actionType": { "type": "string" },
+        "targetId": { "type": "string" },
+        "targetName": { "type": "string" },
+        "timestamp": { "type": "string", "format": "date-time" }
+      },
+      "required": ["adminUid", "actionType", "targetId", "timestamp"]
+    }
+  },
+  "auth": {
+    "providers": ["password", "google", "apple"]
+  },
+  "firestore": {
+    "structure": [
+      {
+        "path": "/user_profiles/{userId}",
+        "definition": {
+          "entityName": "UserProfile",
+          "schema": { "$ref": "#/backend/entities/UserProfile" },
+          "description": "Root collection for all user data."
+        }
+      },
+      {
+        "path": "/community_posts/{postId}",
+        "definition": {
+          "entityName": "CommunityPost",
+          "schema": { "$ref": "#/backend/entities/CommunityPost" },
+          "description": "Platform-wide feed for creator updates and concepts."
+        }
+      },
+      {
+        "path": "/promo_codes/{codeId}",
+        "definition": {
+          "entityName": "PromoCode",
+          "schema": { "$ref": "#/backend/entities/PromoCode" },
+          "description": "Collection for time-limited access codes."
+        }
+      },
+      {
+        "path": "/mangas/{mangaId}",
+        "definition": {
+          "entityName": "Manga",
+          "schema": { "$ref": "#/backend/entities/Manga" },
+          "description": "Root collection for manga series metadata."
+        }
+      },
+      {
+        "path": "/mangas/{mangaId}/chapters/{chapterId}",
+        "definition": {
+          "entityName": "Chapter",
+          "schema": { "$ref": "#/backend/entities/Chapter" },
+          "description": "Subcollection for manga chapters."
+        }
+      },
+      {
+        "path": "/creator_applications/{applicationId}",
+        "definition": {
+          "entityName": "CreatorApplication",
+          "schema": { "$ref": "#/backend/entities/CreatorApplication" },
+          "description": "Root collection for creator applications."
+        }
+      },
+      {
+        "path": "/payout_requests/{requestId}",
+        "definition": {
+          "entityName": "PayoutRequest",
+          "schema": { "$ref": "#/backend/entities/PayoutRequest" },
+          "description": "Collection for administrative payout processing."
+        }
+      },
+      {
+        "path": "/admin_logs/{logId}",
+        "definition": {
+          "entityName": "AdminLog",
+          "schema": { "$ref": "#/backend/entities/AdminLog" },
+          "description": "Permanent audit trail of staff actions."
+        }
+      }
+    ]
+  }
+}
