@@ -5,6 +5,7 @@ import { Providers } from '@/components/providers';
 import { Inter, Space_Grotesk } from 'next/font/google';
 import { cn } from '@/lib/utils';
 import { AppLayout } from '@/components/layout/app-layout';
+import { Analytics } from '@vercel/analytics/next';
 
 const fontBody = Inter({
   subsets: ['latin'],
@@ -40,6 +41,7 @@ export default function RootLayout({
         <Providers>
           <AppLayout>{children}</AppLayout>
         </Providers>
+        <Analytics />
       </body>
     </html>
   );
